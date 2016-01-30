@@ -1,6 +1,6 @@
 # Message formats
 All messages are encoded in ASCII characters inside a sms-message. 
-There are _prefix based_ and _binary_ message formats. The prefix based formats can contain a message text which is entered via the apps homescreen. Binary messages are composed by the paint activity. This document lists all avaiable prefixes and describes the binary format.
+There are _prefix based_ and _binary_ message formats. The prefix based formats can contain a message text which is entered via the apps homescreen. Binary messages are composed by the paint activity. This document lists all available prefixes and describes the binary format.
 
 
 ## Ascii Art, Cowsay and Figlet Messages
@@ -26,7 +26,7 @@ There are _prefix based_ and _binary_ message formats. The prefix based formats 
 
 ## Bitmap messages (Engel Daten Format EDF)
 EDF messages are basically 2bit bitmaps with a fixed width of 24 characters (determined by the printer in the receiving server). 
-They start with the prefix #P immediatly followed by a 4 character alphabet. The actual bitmap follows directly in a base64 encoded form. This way a 24x18 bitmap can be encoded into a single sms message. While the app currently dictates that size, there should not be a problem to send shorter or longer bitmaps.
+They start with the prefix #P immediately followed by a 4 character alphabet. Then the actual bitmap follows in a base64 encoded form. This way a 24x18 bitmap can be encoded into a single sms message. While the app currently dictates that size, there should not be a problem to send shorter or longer bitmaps.
 The binary bitmap data is little endian encoded.
 
 Given the following alphabet (position and binary are determined by the position in the alphabet array)
