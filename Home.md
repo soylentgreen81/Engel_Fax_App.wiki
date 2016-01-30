@@ -55,3 +55,5 @@ The message would be encoded as
 #PABCDBsA=
 ```
 Where #P is the prefix part, ABCD is the alphabet and BsA= the base64 representation of 00 00 01 10 11
+
+The app uses a default alphabet which consists of **_whitespace_**,** .**,** +**, and **#**
