@@ -46,6 +46,7 @@ This format just uses simple prefixes and can be sent together with a standard s
 |#CV            |vader-koala    | 
 
 ## Figlet fonts
+Unlike the cowsay and ascii art prefixes, the figlet font styles the message itself in an ascii art font. Be aware that even short messages can become rather long!
 | Prefix /Index | Name          | 
 | ------------- |---------------| 
 |#F3            |banner3-D      | 
