@@ -4,25 +4,57 @@ There are _prefix based_ and _binary_ message formats. The prefix based formats 
 
 
 ## Ascii Art, Cowsay and Figlet Messages
+
+## Ascii Art
 | Prefix /Index | Name          | 
 | ------------- |---------------| 
-|AA             |einhorn2.txt   |
-|Aa             |einhorn.txt    |
-|AB             |batman.txt     |
-|Ab             |bolizei.txt    |
-|AC             |cat.txt        |
-|Ac             |christmas.txt  |
-|AE             |elephant       |
-|Ae             |eule.txt       |
-|AF             |face.txt       |
-|Af             |faschistan1.txt|
-|Ag             |gammler.txt    |
-|AP             |partybot.txt   |
-|Ap             |party.txt      |
-|AR             |roflkopter.txt |
-|AT             |teletubbie.txt |
-|AX             |penis.txt      |
-|Ax             |penis2.txt     |
+|#AA            |einhorn2.txt   |
+|#Aa            |einhorn.txt    |
+|#AB            |batman.txt     |
+|#Ab            |bolizei.txt    |
+|#AC            |cat.txt        |
+|#Ac            |christmas.txt  |
+|#AE            |elephant       |
+|#Ae            |eule.txt       |
+|#AF            |face.txt       |
+|#Af            |faschistan1.txt|
+|#Ag            |gammler.txt    |
+|#AP            |partybot.txt   |
+|#Ap            |party.txt      |
+|#AR            |roflkopter.txt |
+|#AT            |teletubbie.txt |
+|#AX            |penis.txt      |
+|#Ax            |penis2.txt     |
+
+## Cowsay
+| Prefix /Index | Name          | 
+| ------------- |---------------| 
+|#CB            |bong           | 
+|#Cb            |bunny          | 
+|#CC            |small          | 
+|#CE            |elephant       | 
+|#CH            |hellokitty     | 
+|#CK            |koala          | 
+|#CL            |luke-koala     | 
+|#CM            |milk           | 
+|#CR            |ren            | 
+|#CS            |stimpy         | 
+|#Cs            |sheep          | 
+|#CT            |tux            | 
+|#CV            |vader-koala    | 
+
+## Figlet fonts
+| Prefix /Index | Name          | 
+| ------------- |---------------| 
+|#F3            |banner3-D      | 
+|#FC            |contessa       | 
+|#Fc            |cybermedium    | 
+|#FI            |isometric4     | 
+|#FL            |larry3d        | 
+|#FM            |mini           | 
+|#FS            |short          | 
+|#Fs            |straight       | 
+
 
 ## Bitmap messages (Engel Daten Format EDF)
 EDF messages are basically 2bit bitmaps with a fixed width of 24 characters (determined by the printer in the receiving server). 
