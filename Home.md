@@ -3,8 +3,8 @@ All messages are encoded in ASCII characters inside a sms-message.
 There are _prefix based_ and _binary_ message formats. The prefix based formats can contain a message text which is entered via the apps homescreen. Binary messages are composed by the paint activity. This document lists all available prefixes and describes the binary format.
 
 
-## Ascii Art, Cowsay and Figlet Messages
-These messages are simple prefixes and can be sent together with a standard sms message. They must be the first characters in the message. The app will show you a live preview containing the entered text before sending it over the air.
+## Prefix based messages
+This format just uses simple prefixes and can be sent together with a standard sms text. The prefix must be the first characters in the message (hence the name^^) The app will show you a live preview containing the entered text before sending it over the air.
 
 
 ## Ascii Art
